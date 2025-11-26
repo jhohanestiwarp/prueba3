@@ -1,0 +1,11 @@
+{
+    "$schema": "./node_modules/nx/schemas/workspace-schema.json",
+    "version": 2,
+    "projects": {
+      "common-app": "libs/common-app",
+      "http-app": "apps/http-app",
+      "rabbit-mq": "libs/rabbit-mq",
+      "soap-client": "libs/soap-client"
+    }
+  }
+  
